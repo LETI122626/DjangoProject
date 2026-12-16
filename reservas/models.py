@@ -18,4 +18,4 @@ class Reserva(models.Model):
     hora = models.TimeField()
 
     def __str__(self):
-        return f"{self.campo.nome} - {self.data} {self.hora} ({self.utilizador.username})"
+        return f"{self.campo.nome} - {self.data} {self.hora} ({self.campo.modalidade}) ({self.utilizador.username})"

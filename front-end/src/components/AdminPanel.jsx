@@ -100,7 +100,11 @@ function AdminPanel() {
                 <h3>Campos</h3>
                 <table>
                     <thead>
-                        <tr><th>Nome</th><th>Modalidade</th><th>Preço</th><th>Ações</th></tr>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Modalidade</th>
+                            <th>Preço</th>
+                            <th>Ações</th></tr>
                     </thead>
                     <tbody>
                         {campos.map(c => (
@@ -125,13 +129,19 @@ function AdminPanel() {
                 <h3>Reservas</h3>
                 <table>
                     <thead>
-                        <tr><th>Utilizador</th><th>Campo</th><th>Data</th><th>Hora</th><th>Ações</th></tr>
+                        <tr><th>Utilizador</th>
+                            <th>Campo</th>
+                            <th>modalidade</th>
+                            <th>Data</th>
+                            <th>Hora</th>
+                            <th>Ações</th></tr>
                     </thead>
                     <tbody>
                         {reservas.map(r => (
                             <tr key={r.id}>
                                 <td>{r.utilizador}</td>
                                 <td>{r.campo}</td>
+                                <td>{r.modalidade}</td>
                                 <td>{r.data}</td>
                                 <td>{r.hora}</td>
                                 <td>

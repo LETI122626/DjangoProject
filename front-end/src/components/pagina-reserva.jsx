@@ -131,6 +131,7 @@ function ReservaCampo() {
                         <tr>
                             <th>Utilizador</th>
                             <th>Campo</th>
+                             <th>modalidade</th>
                             <th>Data</th>
                             <th>Hora</th>
                         </tr>
@@ -140,6 +141,7 @@ function ReservaCampo() {
                             <tr key={r.id}>
                                 <td>{r.utilizador}</td>
                                 <td>{r.campo}</td>
+                                <td>{r.modalidade}</td>
                                 <td>{r.data}</td>
                                 <td>{r.hora}</td>
                             </tr>

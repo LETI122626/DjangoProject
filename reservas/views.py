@@ -1,5 +1,5 @@
 from django.contrib.auth.models import User
-from django.contrib.auth import authenticate, login, logout
+from django.contrib.auth import authenticate, login
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
@@ -72,12 +72,6 @@ def login_view(request):
         )
 
 
-'''
-@api_view(['GET'])
-def logout_view(request):
-    logout(request)
-    return Response({'msg': 'Sessão terminada com sucesso.'})
-'''
 
 @api_view(['GET'])
 @permission_classes([IsAuthenticated])
@@ -99,6 +93,7 @@ def reservas_view(request):
                 'id': r.id,
                 'utilizador': r.utilizador.username,
                 'campo': r.campo.nome,
+                'modalidade':r.campo.modalidade,
                 'data': r.data,
                 'hora': r.hora,
             })
@@ -195,6 +190,7 @@ def admin_reservas_view(request):
             'id': r.id,
             'utilizador': r.utilizador.username,
             'campo': r.campo.nome,
+            'modalidade': r.campo.modalidade,
             'data': r.data,
             'hora': r.hora,
         })
