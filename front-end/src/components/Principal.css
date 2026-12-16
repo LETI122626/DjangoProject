@@ -1,0 +1,98 @@
+.titulo-homepage{
+  font-size: 3rem;
+  padding: 20px;
+
+}
+
+.texto-homepage{
+  font-size: 1.5rem;
+  padding: 20px;
+}
+/*---------------------------------------------------------------*/
+.buttons-default{
+  background-color: #f5b800;
+  color: #111111;
+  border-radius:12px;
+  display:flex;
+  gap:12px;
+  margin-top:12px;
+  font-size:1.5rem;
+}
+.buttons-default:hover {
+  background-color: #ffca28;
+}
+
+.Buttons-default:active{
+  transform: scale(0.98);
+}
+.form-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+/*---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.login-form {
+  background-color: #161616;
+    border-radius: 12px;
+  padding: 32px;
+    width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form h2 {
+  text-align: center;
+}
+
+.login-form label {
+  color: #d4d4d4;
+ font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"],
+.login-form input[type="number"] {
+  background-color: #242424;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.buttons-default:active {
+  transform: scale(0.98);
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"],
+.login-form input[type="date"],
+.login-form input[type="time"],
+.login-form input[type="number"],
+.login-form select {
+  background-color: #242424;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
