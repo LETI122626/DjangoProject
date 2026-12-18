@@ -21,8 +21,8 @@ function Home() {
       </p>
       <Slideshow />
       <p className="texto-homepage">
-        Para a realização da reserva de campo é necessário efetuar o login.
-        Também pode consultar os horários sem efetuar o login.
+        Para a consulta ou realização da reserva de campo é necessário efetuar o login.
+
       </p>
       <div style={{ textAlign: 'center', margin: '15px 0' }}>
         <button className="buttons-default" onClick={() => navigate('/login')}>
