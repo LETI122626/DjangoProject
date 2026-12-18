@@ -8,7 +8,3 @@ class CampoSerializer(serializers.ModelSerializer):
         fields = ('id', 'nome', 'modalidade', 'preco')
 
 
-class ReservaSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = Reserva
-        fields = ('id', 'utilizador', 'campo', 'data', 'hora')

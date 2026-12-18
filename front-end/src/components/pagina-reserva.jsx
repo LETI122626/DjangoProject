@@ -125,11 +125,11 @@ function ReservaCampo() {
                     {mensagem && <p className="texto-homepage">{mensagem}</p>}
                 </form>
 
-                <h3>Reservas Marcadas</h3>
+                <h3>As minhas reservas</h3>
                 <table>
                     <thead>
                         <tr>
-                            <th>Utilizador</th>
+
                             <th>Campo</th>
                              <th>modalidade</th>
                             <th>Data</th>
@@ -139,7 +139,6 @@ function ReservaCampo() {
                     <tbody>
                         {reservas.map(r => (
                             <tr key={r.id}>
-                                <td>{r.utilizador}</td>
                                 <td>{r.campo}</td>
                                 <td>{r.modalidade}</td>
                                 <td>{r.data}</td>
