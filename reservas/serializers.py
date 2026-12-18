@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Campo, Reserva
+from .models import Campo
 
 
 class CampoSerializer(serializers.ModelSerializer):
